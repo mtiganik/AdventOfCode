@@ -1,5 +1,4 @@
-
-arr = []
+arr, p1, p2 = [],1,1
 
 def isIntInArr(val):
     for el in arr:
@@ -16,11 +15,9 @@ for x in open("input.txt"):
 
 arr.sort(reverse=True)
 
-el1 = arr[0]
-el2 = arr[1]
-el3 = arr[2]
+for i in range(0,3):
+    p1 *= arr[i][1]
+    p2 *= arr[-i-1][1]
 
-p1 = el1[1]*el2[1]*el3[1]
-# Sort by 
-
-print(p1)
+print("Part1:" ,p1)
+print("Part2:" ,p2)
